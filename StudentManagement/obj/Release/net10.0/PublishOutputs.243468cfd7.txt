@@ -1,0 +1,5 @@
+c:\Users\abhir\Desktop\OOPS\StudentManagement\bin\Release\net10.0\publish\StudentManagement.exe
+c:\Users\abhir\Desktop\OOPS\StudentManagement\bin\Release\net10.0\publish\StudentManagement.dll
+c:\Users\abhir\Desktop\OOPS\StudentManagement\bin\Release\net10.0\publish\StudentManagement.deps.json
+c:\Users\abhir\Desktop\OOPS\StudentManagement\bin\Release\net10.0\publish\StudentManagement.runtimeconfig.json
+c:\Users\abhir\Desktop\OOPS\StudentManagement\bin\Release\net10.0\publish\StudentManagement.pdb
